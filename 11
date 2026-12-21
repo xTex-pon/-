@@ -1,0 +1,16 @@
+fun main(){
+    var x = arrayOf(5, 8, 12, 3, 7)
+    val x1 = x[0]
+    val x2 = x[4]
+    println(x1); println(x2)
+    println()
+
+    println(x.size)
+
+    println()
+
+    x[1] = 100
+    for(number in x){
+        println("$number\t")
+    }
+}
