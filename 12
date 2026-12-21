@@ -1,0 +1,19 @@
+    fun main(){
+    val numbers = arrayOf(4, 7, 2, 9, 6)
+    val sum = numbers.sum()
+    print("Сумма: ")
+        println(sum)
+
+        val x = numbers.maxOrNull()
+        print("Большее: ")
+        println(x)
+
+        val y = numbers.minOrNull()
+        print("Меньшое: ")
+        println(y)
+
+        val p = numbers.average()
+        print("Среднее значение: ")
+        println(p)
+
+}
