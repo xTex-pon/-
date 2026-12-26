@@ -1,0 +1,14 @@
+fun main(){
+    println("Привет Mira")
+    val name = "Mira"
+    var points = 7
+    println("$name | $points points")
+
+print("Сколько points игрок получил за выполнение задания: ")
+    points += readln().toInt()
+    println("За выполнение задания игроку начисляются points")
+
+    if (points <0){
+        println("Ошибка начисления")
+    }else{println("Счёт игрока: $points points")}
+}
